@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19629 | 2026-11-24 | 2026-12-01 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6458 | 2026-11-26 | 2026-12-01 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-01 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-01 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19629 | 2026-11-24 | 2026-12-02 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-02 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-02 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-02 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,21 +26,21 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
-| 2026-11-27 | AU | Added | Kazem Hamad | Individual | 1373 (2001) |
-| 2026-11-27 | AU | Added | Zohair Hassib | Individual | 1373 (2001) |
-| 2026-11-26 | UK | Amended | Sarim Al-Din MUFADDAL | Individual | The Global Human Rights and International Humanitarian Law Sanctions Regulations 2026 |
-| 2026-11-26 | UK | Added | IMO 8027705 | Ship | The Libya (Sanctions) (EU Exit) Regulations 2020 |
-| 2026-11-26 | AU | Added | Aegean | Vessel | 1970 (Libya) |
-| 2026-11-25 | UN | Added | Aegean | Entity | Libya |
-| 2026-11-24 | US | Added | ABBASI, Mohammad Hossein | Individual | IRAN-EO13902 |
-| 2026-11-24 | US | Added | FAZLJU, Parviz | Individual | IRAN-EO13902 |
-| 2026-11-24 | US | Added | AKHLAGHI, Mahmoud | Individual | IRAN-EO13902 |
-| 2026-11-24 | US | Added | MELLAT EXCHANGE COMPANY | Entity | IRAN-EO13902 |
-| 2026-11-24 | US | Added | IRAN CENTER FOR EXCHANGE OF CURRENCY AND GOLD | Entity | IRAN-EO13902 |
-| 2026-11-24 | US | Added | ROBUST TRADING LLC | Entity | IRAN-EO13871 |
-| 2026-11-24 | US | Added | INTEGRAL PETRO ENERGY TRADING LLC | Entity | IRAN-EO13902 |
-| 2026-11-24 | US | Added | BERKELEY TRADING LLC | Entity | IRAN-EO13902 |
-| 2026-11-24 | US | Added | ALAM AL SAHRA BUILDING MATERIALS TRADING CO. L.L.C | Entity | IRAN-EO13902 |
+| 2026-12-02 | UK | Added | JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY ENTERPRISE ELTEX | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | JOINT STOCK COMPANY 'VREMYA-CH' | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | JOINT STOCK COMPANY FAB RASSVET | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY 5S GROUP | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | BUREAU 1440 LIMITED LIABILITY COMPANY | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | MAUNDER MASCHINEN LIMITED LIABILITY COMPANY | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY ERSTVAK | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | MAISON DU COMMERCE DU TOGO | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | JOINT STOCK COMPANY GEOFIZIKA COSMOS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | JOINT STOCK COMPANY URALREDMET | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | Maksim Vladimirovich FILCHENKOV | Individual | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)

@@ -6,7 +6,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Country | US | UK | AU | UN |
 |---|---|---|---|---|
-| Russia | 5218 | 1319 | 1082 | 12 |
+| Russia | 5218 | 1334 | 1082 | 12 |
 | Iran | 1721 | 253 | 159 | 32 |
 | China | 1199 | 119 | 2 | 7 |
 | Mexico | 1228 | 0 | 0 | 0 |
@@ -46,7 +46,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Program / regime | Listings |
 |---|---|
-| The Russia (Sanctions) (EU Exit) Regulations 2019 | 3556 |
+| The Russia (Sanctions) (EU Exit) Regulations 2019 | 3573 |
 | The Syria (Sanctions) (EU Exit) Regulations 2019 | 352 |
 | Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019 | 333 |
 | The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 | 303 |
