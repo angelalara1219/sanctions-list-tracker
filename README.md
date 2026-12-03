@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19629 | 2026-11-24 | 2026-12-02 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-02 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-02 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-02 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19630 | 2026-12-03 | 2026-12-03 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-03 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-03 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-03 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,6 +26,7 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
+| 2026-12-03 | US | Added | BUTT, Omer Farooq | Individual | IRAN-EO13902 |
 | 2026-12-02 | UK | Added | JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY ENTERPRISE ELTEX | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-02 | UK | Added | JOINT STOCK COMPANY 'VREMYA-CH' | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
@@ -40,7 +41,6 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 | 2026-12-02 | UK | Added | JOINT STOCK COMPANY GEOFIZIKA COSMOS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-02 | UK | Added | JOINT STOCK COMPANY URALREDMET | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-02 | UK | Added | Maksim Vladimirovich FILCHENKOV | Individual | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY RESEARCH AND PRODUCTION ENTERPRISE UNIVERSAL PRIBOR | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)

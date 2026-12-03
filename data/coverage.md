@@ -10,7 +10,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Iran | 1721 | 253 | 159 | 32 |
 | China | 1199 | 119 | 2 | 7 |
 | Mexico | 1228 | 0 | 0 | 0 |
-| UAE | 785 | 206 | 0 | 3 |
+| UAE | 786 | 206 | 0 | 3 |
 | Ukraine | 241 | 260 | 117 | 0 |
 | Syria | 300 | 99 | 107 | 8 |
 | North Korea | 233 | 119 | 0 | 141 |
@@ -36,7 +36,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | IFSR | 1623 |
 | SDNTK | 1363 |
 | NPWMD | 1205 |
-| IRAN-EO13902 | 1130 |
+| IRAN-EO13902 | 1131 |
 | ILLICIT-DRUGS-EO14059 | 808 |
 | GLOMAG | 739 |
 | IRAN | 679 |
