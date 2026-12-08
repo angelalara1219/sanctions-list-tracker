@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19630 | 2026-12-03 | 2026-12-04 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-04 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-04 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-04 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19567 | 2026-12-08 | 2026-12-08 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-08 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-08 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-08 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,21 +26,21 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
-| 2026-12-03 | US | Added | BUTT, Omer Farooq | Individual | IRAN-EO13902 |
-| 2026-12-02 | UK | Added | JOINT STOCK COMPANY GAZPROM SPACE SYSTEMS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY ENTERPRISE ELTEX | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | JOINT STOCK COMPANY 'VREMYA-CH' | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | JOINT STOCK COMPANY FAB RASSVET | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY HOLDING INTELLIGENT COMPUTER SYSTEMS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY 5S GROUP | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | BUREAU 1440 LIMITED LIABILITY COMPANY | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | MAUNDER MASCHINEN LIMITED LIABILITY COMPANY | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | LIMITED LIABILITY COMPANY ERSTVAK | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | MAISON DU COMMERCE DU TOGO | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | JOINT STOCK COMPANY GEOFIZIKA COSMOS | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | JOINT STOCK COMPANY URALREDMET | Entity | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-02 | UK | Added | Maksim Vladimirovich FILCHENKOV | Individual | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-08 | US | Removed | CANO ALZATE, Yolanda Sofia | Individual | SDNT |
+| 2026-12-08 | US | Removed | KUJUNDZIC, Predrag | Individual | BALKANS |
+| 2026-12-08 | US | Removed | DIAS DE MENDONCA, Leonardo | Individual | SDNTK |
+| 2026-12-08 | US | Removed | ZARIC, Simo | Individual | BALKANS |
+| 2026-12-08 | US | Removed | PAVKOVIC, Nebojsa | Individual | BALKANS |
+| 2026-12-08 | US | Removed | NALETILIC, Mladen | Individual | BALKANS |
+| 2026-12-08 | US | Removed | MORINA, Xhavit | Individual | BALKANS |
+| 2026-12-08 | US | Removed | HADZIHASANOVIC, Enver | Individual | BALKANS |
+| 2026-12-08 | US | Removed | BRDJANIN, Radoslav | Individual | BALKANS |
+| 2026-12-08 | US | Removed | TODOBOLSAS Y COLSOBRES | Entity | SDNT |
+| 2026-12-08 | US | Removed | UNIDAS S.A. | Entity | SDNT |
+| 2026-12-08 | US | Removed | OCCIDENTAL DE PAPELES LTDA. | Entity | SDNT |
+| 2026-12-08 | US | Removed | MIRA E.U. | Entity | SDNT |
+| 2026-12-08 | US | Removed | DRAGADOS Y MUELLES GAVIOTA LTDA. | Entity | SDNT |
+| 2026-12-08 | US | Removed | CRIADERO LA LUISA E.U. | Entity | SDNT |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)

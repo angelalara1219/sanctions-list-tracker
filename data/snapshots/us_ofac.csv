@@ -277,25 +277,10 @@ entry_id,name,entry_type,programs,countries
 7280,JEMAA ISLAMIYAH,Entity,FTO; SDGT,
 7281,"GOMEZ BUSTAMANTE, Luis Hernando",Individual,SDNT,Colombia
 7282,"MONTOYA SANCHEZ, Diego Leon",Individual,SDNT,Colombia
-7283,AGRICOLA DOIMA DEL NORTE DEL VALLE LTDA.,Entity,SDNT,Colombia
-7284,AGROPECUARIA MIRALINDO S.A.,Entity,SDNT,Colombia
-7286,GANADERIA EL VERGEL LTDA.,Entity,SDNT,Colombia
-7287,GANADERIAS BILBAO LTDA.,Entity,SDNT,Colombia
-7288,INMOBILIARIA EL ESCORIAL LTDA.,Entity,SDNT,Colombia
-7289,INMOBILIARIA LINARES LTDA.,Entity,SDNT,Colombia
-7290,INMOBILIARIA PASADENA LTDA.,Entity,SDNT,Colombia
-7291,INVERSIONES LA QUINTA Y CIA. LTDA.,Entity,SDNT,Colombia
-7292,LADRILLERA LA CANDELARIA LTDA.,Entity,SDNT,Colombia
-7293,MONTOYA LUNA E HIJOS Y CIA. S.C.S.,Entity,SDNT,Colombia
-7294,ORGANIZACION LUIS HERNANDO GOMEZ BUSTAMANTE Y CIA S.C.S.,Entity,SDNT,Colombia
-7295,VISCAYA LTDA.,Entity,SDNT,Colombia
-7302,"GOMEZ APONTE, Laura Victoria",Individual,SDNT,Colombia
 7303,"GOMEZ GOMEZ, Viviana",Individual,SDNT,Colombia
 7304,"GOMEZ JARAMILLO, Olga Cecilia",Individual,SDNT,Colombia
-7308,"HURTADO ROMERO, Jairo Jose",Individual,SDNT,Colombia
 7313,"MONTOYA SANCHEZ, Eugenio",Individual,SDNT,Colombia
 7314,"MONTOYA SANCHEZ, Juan Carlos",Individual,SDNT,Colombia
-7316,"RUIZ CASTANO, Maria Helena",Individual,SDNT,Colombia
 7317,"ECHEBERRIA SIMARRO, Leire",Individual,SDGT,
 7318,"ECHEGARAY ACHIRICA, Alfonso",Individual,SDGT,
 7320,"VALLEJO FRANCO, Inigo",Individual,SDGT,
@@ -318,20 +303,10 @@ entry_id,name,entry_type,programs,countries
 7513,"MNANGAGWA, Emmerson Dambudzo",Individual,GLOMAG,Zimbabwe
 7522,"MUCHINGURI, Oppah Charm Zvipange",Individual,GLOMAG,Zimbabwe
 7574,"VALENCIA TRUJILLO, Joaquin Mario",Individual,SDNT,Colombia
-7576,BANANERA AGRICOLA S.A.,Entity,SDNT,Colombia
 7579,CIA. MINERA DAPA S.A.,Entity,SDNT,Colombia
-7580,COMPANIA DE FOMENTO MERCANTIL S.A.,Entity,SDNT,Colombia
-7581,CONSTRUCCIONES PROGRESO DEL PUERTO S.A.,Entity,SDNT,Colombia
-7583,CREDISA S.A.,Entity,SDNT,Colombia
-7584,CRIADERO LA LUISA E.U.,Entity,SDNT,Colombia
-7585,DRAGADOS Y MUELLES GAVIOTA LTDA.,Entity,SDNT,Colombia
 7589,GRANJA LA SIERRA LTDA.,Entity,SDNT,Colombia
 7590,GRAN MUELLE S.A.,Entity,SDNT,Colombia
-7593,MIRA E.U.,Entity,SDNT,Colombia
-7595,OCCIDENTAL DE PAPELES LTDA.,Entity,SDNT,Colombia
 7598,SERVICIO AEREO DE SANTANDER E.U.,Entity,SDNT,Colombia
-7600,UNIDAS S.A.,Entity,SDNT,Colombia
-7631,TODOBOLSAS Y COLSOBRES,Entity,SDNT,Colombia
 7637,AL-AQSA FOUNDATION,Entity,SDGT,
 7638,AL-AQSA E.V.,Entity,SDGT,Germany
 7639,STICHTING AL-AQSA,Entity,SDGT,Netherlands
@@ -356,7 +331,6 @@ entry_id,name,entry_type,programs,countries
 7661,"BLASKIC, Tihomir",Individual,BALKANS,
 7662,"BORAVCANIN, Ljubomir",Individual,BALKANS,
 7664,"BOSKOVSKI, Ljube",Individual,BALKANS,
-7665,"BRDJANIN, Radoslav",Individual,BALKANS,
 7666,"BUTKA, Spiro",Individual,BALKANS,
 7668,"CERKEZ, Mario",Individual,BALKANS,
 7669,"CESIC, Ranko",Individual,BALKANS,
@@ -374,7 +348,6 @@ entry_id,name,entry_type,programs,countries
 7683,"GALIC, Stanislav",Individual,BALKANS,
 7686,"GRUBAN, Momcilo",Individual,BALKANS,
 7687,"HABIBI, Skender",Individual,BALKANS,
-7688,"HADZIHASANOVIC, Enver",Individual,BALKANS,
 7689,"HALILI, Nevzat",Individual,BALKANS,
 7691,"HARADINAJ, Daut",Individual,BALKANS,
 7692,"HASANI, Zhavit",Individual,BALKANS,
@@ -422,12 +395,10 @@ entry_id,name,entry_type,programs,countries
 7741,"MILOSEVIC, Milanka",Individual,BALKANS,
 7742,"MILOSEVIC, Slobodan",Individual,BALKANS,
 7744,"MLADIC, Ratko",Individual,BALKANS,
-7745,"MORINA, Xhavit",Individual,BALKANS,
 7746,"MRDJA, Darko",Individual,BALKANS,
 7749,"MUSLIU, Isak",Individual,BALKANS,
 7751,"MUSLIU, Shefqet",Individual,BALKANS,
 7752,"MUSTAFA, Rrustem",Individual,BALKANS,
-7753,"NALETILIC, Mladen",Individual,BALKANS,
 7754,NATIONAL COMMITTEE FOR THE LIBERATION AND PROTECTION OF ALBANIAN LANDS,Entity,BALKANS,
 7755,NATIONAL LIBERATION ARMY,Entity,BALKANS,
 7756,NATIONAL MOVEMENT FOR THE LIBERATION OF KOSOVO,Entity,BALKANS,
@@ -436,7 +407,6 @@ entry_id,name,entry_type,programs,countries
 7761,"NIKOLIC, Zarko",Individual,BALKANS,
 7762,"OBRENOVIC, Dragan",Individual,BALKANS,
 7765,"PANDUREVIC, Vinko",Individual,BALKANS,
-7766,"PAVKOVIC, Nebojsa",Individual,BALKANS,
 7767,"PERIC, Jozo",Individual,BALKANS,
 7768,"PLAVSIC, Biljana",Individual,BALKANS,
 7769,"POLITICAL COUNCIL OF PRESEVO, MEDVEDJA, AND BUJANOVAC",Entity,BALKANS,
@@ -477,11 +447,9 @@ entry_id,name,entry_type,programs,countries
 7811,"XHAFERI, Shefit",Individual,BALKANS,
 7812,"XHEMAJLI, Emrush",Individual,BALKANS,
 7813,"XHEMAJLI, Muhamet",Individual,BALKANS,
-7814,"ZARIC, Simo",Individual,BALKANS,
 7815,"ZELEN-KARADZIC, Ljiljana",Individual,BALKANS,
 7817,"ZIGIC, Zoran",Individual,BALKANS,
 7818,"ZUPLJANIN, Stojan",Individual,BALKANS,
-7819,"DIAS DE MENDONCA, Leonardo",Individual,SDNTK,
 7820,"ESPARRAGOZA MORENO, Juan Jose",Individual,SDNTK,Mexico
 7821,"PALMA SALAZAR, Jesus Hector",Individual,SDNTK,Mexico
 7822,"QUINTERO MERAZ, Jose Albino",Individual,SDNTK,
@@ -618,7 +586,6 @@ entry_id,name,entry_type,programs,countries
 8115,"JAKUPI, Avdyl",Individual,BALKANS,
 8116,"KOJIC, Radomir",Individual,BALKANS,
 8117,"KOVAC, Tomislav",Individual,BALKANS,
-8118,"KUJUNDZIC, Predrag",Individual,BALKANS,
 8119,"MARIJANOVIC, Milovan",Individual,BALKANS,
 8120,"SARAC, Ivan",Individual,BALKANS,
 8122,"SHAQIRI, Xhezair",Individual,BALKANS,
@@ -945,13 +912,9 @@ entry_id,name,entry_type,programs,countries
 9990,"GOMEZ BUSTAMANTE, Wilmer de Jesus",Individual,SDNT,Colombia
 9991,"GIRALDO FRANCO, Juan Carlos",Individual,SDNT,Colombia
 9992,"ROJAS FRANCO, Jaime",Individual,SDNT,Colombia
-9993,"CANO ALZATE, Yolanda Sofia",Individual,SDNT,Colombia
 9995,"PATINO RESTREPO, Carlos Arturo",Individual,SDNT,Colombia
 9996,"GOMEZ BUSTAMANTE, Luis Alfonso",Individual,SDNT,Colombia
-10001,INVERSIONES MACARNIC PATINO Y CIA S.C.S.,Entity,SDNT,Colombia
 10002,COMERCIALIZADORA DE CAFE DEL OCCIDENTE CODECAFE LTDA.,Entity,SDNT,Colombia
-10003,GOMEZ MARIN LTDA.,Entity,SDNT,Colombia
-10004,GAVIOTAS LTDA.,Entity,SDNT,Colombia
 10007,"AHMAD, Najmuddin Faraj",Individual,SDGT,Norway
 10009,"AL-ALI, Hamid",Individual,SDGT,
 10010,"AL-JALAMAH, Jaber",Individual,SDGT,
@@ -1017,7 +980,6 @@ entry_id,name,entry_type,programs,countries
 10365,JAMARO CONSTRUCTORES S.A. DE C.V.,Entity,SDNTK,Mexico
 10366,NUEVA INDUSTRIA DE GANADEROS DE CULIACAN S.A. DE C.V.,Entity,SDNTK,Mexico
 10368,BANK SADERAT IRAN,Entity,IRAN; SDGT; IFSR,Iran; France; Germany; Greece; Lebanon; Oman; Qatar; Turkmenistan; United Arab Emirates; Afghanistan; United Kingdom
-10369,AZZA AIR TRANSPORT COMPANY LTD.,Entity,DARFUR,Sudan
 10371,FARAYAND TECHNIQUE,Entity,NPWMD; IFSR,Iran
 10373,"AL-DULAYMI, Hasan Hashim Khalaf",Individual,IRAQ2,Syria; Iraq
 10374,"AL-TIKRITI, Ahmed Watban Ibrahim Hasan",Individual,IRAQ2,Syria; Yemen
@@ -1172,7 +1134,6 @@ entry_id,name,entry_type,programs,countries
 10896,"AL-SUBAIY, Khalifa Muhammad Turki",Individual,SDGT,
 10897,"ABD AL-KHALIQ, Adil Muhammad Mahmud",Individual,SDGT,
 10898,"MOHAMMADHASNI, Haji Asad Khan Zarkari",Individual,SDNTK,Afghanistan; Pakistan; United Arab Emirates
-10899,"BELTRAN LEYVA, Marcos Arturo",Individual,SDNTK,Mexico
 10900,BELTRAN LEYVA ORGANIZATION,Entity,SDNTK; ILLICIT-DRUGS-EO14059,Mexico
 10901,"GONZALEZ POLANCO, Hermagoras",Individual,SDNTK,Venezuela; Colombia; Aruba
 10902,'NDRANGHETA,Entity,SDNTK; ILLICIT-DRUGS-EO14059,Italy
@@ -1371,7 +1332,6 @@ entry_id,name,entry_type,programs,countries
 11501,"RENDON HERRERA, Daniel",Individual,SDNTK,Colombia
 11502,HAJI JUMA KHAN ORGANIZATION,Entity,SDNTK,Afghanistan; Pakistan
 11528,"TREVINO MORALES, Miguel",Individual,SDNTK; ILLICIT-DRUGS-EO14059,Mexico
-11530,"CARDENAS GUILLEN, Ezequiel",Individual,SDNTK,Mexico
 11531,"COSTILLA SANCHEZ, Jorge Eduardo",Individual,SDNTK,Mexico
 11532,NAMCHONGANG TRADING CORPORATION,Entity,NPWMD,"Korea, North"
 11533,HONG KONG ELECTRONICS,Entity,NPWMD,Iran
@@ -1425,7 +1385,6 @@ entry_id,name,entry_type,programs,countries
 11654,"LEYVA ESCANDON, Edgardo",Individual,SDNTK,Mexico
 11695,AL-QA'IDA IN THE ARABIAN PENINSULA,Entity,FTO; SDGT,Yemen; Saudi Arabia
 11699,"REYES GARZA, Agustin",Individual,SDNTK,Mexico
-11700,"CONTRERAS NOVOA, Hector",Individual,SDNTK,Mexico
 11701,ESTETICA CAR WASH S.A. DE C.V.,Entity,SDNTK,Mexico
 11702,"ESTETIC CARR DE OCCIDENTE, S.A. DE C.V.",Entity,SDNTK,Mexico
 11705,"MORENO PEREZ, Felipe",Individual,SDNTK,Mexico
@@ -1434,7 +1393,6 @@ entry_id,name,entry_type,programs,countries
 11723,"DE ICAZA LOZANO, Alejandro",Individual,SDNTK,Mexico
 11724,"LABORIN ARCHULETA, Clara Elena",Individual,SDNTK,Mexico
 11725,"BELTRAN LEYVA, Alfredo",Individual,SDNTK,Mexico
-11726,"BELTRAN LEYVA, Hector",Individual,SDNTK,Mexico
 11728,"MOREXPRESS, S.A. DE C.V.",Entity,SDNTK,Mexico
 11730,"ILC EXPORTACIONES, S. DE R.L. DE C.V.",Entity,SDNTK,Mexico
 11737,"ABDILLAHI, Abshir",Individual,SOMALIA,Somalia
@@ -1473,7 +1431,6 @@ entry_id,name,entry_type,programs,countries
 11826,"JEREZ GALEANO, Jaime",Individual,SDNTK,Colombia
 11830,"GUTIERREZ, Dolis",Individual,SDNTK,Colombia
 11831,"OSPINA MURILLO, Wilmer",Individual,SDNTK,Colombia
-11833,"GUERRERO CASTILLO, Pedro Oliveiro",Individual,SDNTK,Colombia
 11834,"GUTIERREZ GARAVITO, Armando",Individual,SDNTK,Spain; Colombia
 11835,"BUSTOS SUAREZ, Danilo",Individual,SDNTK,Colombia
 11836,"BARRERA BARRERA, Daniel",Individual,SDNTK,Colombia
@@ -1497,7 +1454,6 @@ entry_id,name,entry_type,programs,countries
 11865,ESTACION DE SERVICIO SERVIAGRICOLA DEL ARIARI,Entity,SDNTK,Colombia
 11866,ESTACION DE SERVICIO LA TURQUESA,Entity,SDNTK,Colombia
 11867,ESTACION DE SERVICIO LA FLORESTA DE FUENTE DE ORO,Entity,SDNTK,Colombia
-11868,EJERCITO REVOLUCIONARIO POPULAR ANTITERRORISTA DE COLOMBIA,Entity,SDNTK,Colombia
 11869,EMPRESA DE EMPLEOS TEMPORALES LA UNICA LTDA.,Entity,SDNTK,Colombia
 11870,DOLL EXPORT LTDA.,Entity,SDNTK,Colombia; France
 11873,DEWBELLE CENTRO DE ESTETICA Y BELLEZA LTDA.,Entity,SDNTK,Colombia
@@ -1528,12 +1484,10 @@ entry_id,name,entry_type,programs,countries
 11916,"CANO FLORES, Aurelio",Individual,SDNTK,Mexico
 11917,"BARRAGAN BALDERAS, Gilberto",Individual,SDNTK,Mexico
 11918,"MEJIA GONZALEZ, Juan Reyes",Individual,SDNTK,Mexico
-11920,"PENA MENDOZA, Sergio",Individual,SDNTK,Mexico
 11921,"RAMIREZ TREVINO, Mario",Individual,SDNTK,Mexico
 11922,"VELASQUEZ CABALLERO, Ivan",Individual,SDNTK,Mexico
 11923,"TREVINO MORALES, Omar",Individual,SDNTK; ILLICIT-DRUGS-EO14059,Mexico
 11924,"GONZALEZ RODRIGUEZ, Dimas",Individual,SDNTK,Mexico
-11926,"CASTREJON PENA, Victor Nazario",Individual,SDNTK,Mexico
 11927,"SANCHEZ ESTEBAN, Alvaro",Individual,SDNTK,Mexico
 11928,"ACOSTA IBARRA, Ruben",Individual,SDNTK,Mexico
 11929,"FLORES SOTO, Mario",Individual,SDNTK,Mexico
@@ -1554,7 +1508,6 @@ entry_id,name,entry_type,programs,countries
 11945,"RUIZ TLAPANCO, Sergio Enrique",Individual,SDNTK,Mexico
 11946,"VALENZUELA ZUNIGA, Ruben Alejandro",Individual,SDNTK,Mexico
 11947,"MURO GONZALEZ, Proceso Arturo",Individual,SDNTK,Mexico
-11948,"REYES ENRIQUEZ, Luis",Individual,SDNTK,Mexico
 11949,"SOTO PARRA, Miguel Angel",Individual,SDNTK,Mexico
 11950,"PEREZ MANCILLA, Alejandro",Individual,SDNTK,Mexico
 11951,"GUERRA RAMIREZ, Rogelio",Individual,SDNTK,Mexico
@@ -1682,7 +1635,6 @@ entry_id,name,entry_type,programs,countries
 12298,"BASALTOS TONALA, S.A. DE C.V.",Entity,SDNTK,Mexico
 12299,JAYSH AL-ADL,Entity,FTO; SDGT,Iran; Pakistan; Afghanistan
 12306,"GOMEZ ORTIZ, David",Individual,SDNTK,Ecuador; Colombia
-12309,"ALVAREZ ZEPEDA, Alfredo",Individual,SDNTK,Mexico
 12312,KOREA DAESONG BANK,Entity,DPRK,"Korea, North"
 12313,KOREA DAESONG GENERAL TRADING CORPORATION,Entity,DPRK,"Korea, North"
 12314,"FLOREZ SEPULVEDA, Marco Tulio",Individual,SDNTK,Colombia
@@ -1697,14 +1649,11 @@ entry_id,name,entry_type,programs,countries
 12402,"AFRIDI, Amanullah",Individual,SDGT,Pakistan
 12403,"UR-REHMAN, Mati",Individual,SDGT,
 12404,"AZHAR, Abdul Rauf",Individual,SDGT,
-12416,"MOLANO TORRES, Deysi Yamile",Individual,SDNTK,Colombia
 12418,"SANCHEZ REY, German Gonzalo",Individual,SDNTK,Colombia
 12419,"SERRALDE PLAZA, Carlos Fernando",Individual,SDNTK,Colombia; Venezuela
-12423,"DORIA CASTILLO, Danit Dario",Individual,SDNTK,Colombia
 12425,MELRUX RICA S PIZZA,Entity,SDNTK,Colombia
 12426,AMG RICAS PIZZA,Entity,SDNTK,Colombia
 12437,"OBRAS, SERVICIOS Y MANTENIMIENTOS C.A.",Entity,SDNTK,Venezuela
-12440,INVERSIONES MINERAS H.D. EMPRESA UNIPERSONAL,Entity,SDNTK,Colombia
 12446,CIA. AGROINDUSTRIAL PALMERA S.A.,Entity,SDNTK,Colombia
 12449,7 KARNES,Entity,SDNTK,Colombia
 12450,"TAJIDEEN, Ali",Individual,SDGT,
@@ -1738,7 +1687,6 @@ entry_id,name,entry_type,programs,countries
 12481,MEHR BANK,Entity,SDGT; NPWMD; IRGC; IFSR,Iran
 12483,LOS GUEROS,Entity,SDNTK,Mexico
 12486,"RODRIGUEZ OLIVERA, Daniel",Individual,SDNTK,Mexico
-12487,"RODRIGUEZ OLIVERA, Miguel",Individual,SDNTK,Mexico
 12523,SHAHID AHMAD KAZEMI INDUSTRIES GROUP,Entity,NPWMD; IFSR,Iran
 12524,M. BABAIE INDUSTRIES,Entity,NPWMD; IFSR,Iran
 12527,"AVENDANO OJEDA, Sergio",Individual,SDNTK,Mexico
@@ -1828,7 +1776,6 @@ entry_id,name,entry_type,programs,countries
 12748,"QUDSIYAH, Abdul Fatah",Individual,PAARSSR-EO13894,
 12749,"ZAITOUN, Mohammed Dib",Individual,PAARSSR-EO13894,
 12750,"CHIZARI, Mohsen",Individual,SDGT,
-12751,"TORRES FELIX, Manuel",Individual,SDNTK,Mexico
 12753,"NYAKINIYWA, Naima Mohamed",Individual,SDNTK,
 12754,"MWAU, John Harun",Individual,SDNTK,
 12755,"CALLE SERNA, Javier Antonio",Individual,SDNTK,
@@ -2034,7 +1981,6 @@ entry_id,name,entry_type,programs,countries
 13362,DISTRIBUIDORA GERMAY S.A. DE C.V.,Entity,SDNTK,Mexico
 13365,"ESTACIONES DE SERVICIOS CANARIAS, S.A. DE C.V.",Entity,SDNTK,Mexico
 13366,"ESPARRAGOZA GASTELUM, Nadia Patricia",Individual,SDNTK,Mexico
-13367,"ABD EL-RAHMAN, Suhayl Salim",Individual,SOMALIA,
 13368,"OMAR, Omar Awadh",Individual,SOMALIA,
 13369,"AHMED, Abubaker Shariff",Individual,SOMALIA,Kenya
 13370,"LOPEZ PEREZ, Griselda Natividad",Individual,SDNTK,Mexico
@@ -5084,7 +5030,6 @@ entry_id,name,entry_type,programs,countries
 25352,BEHDOKHT,Vessel,IRAN; NPWMD; IFSR,
 25353,GOLBON,Vessel,IRAN; NPWMD; IFSR,
 25354,HAMGAM,Vessel,IRAN; NPWMD; IFSR,
-25355,KHURAN,Vessel,IRAN; NPWMD; IFSR,
 25356,MIAMI PRIDE,Vessel,IRAN; NPWMD; IFSR,
 25357,OURA,Vessel,IRAN; NPWMD; IFSR,
 25358,GOODREACH,Vessel,IRAN; NPWMD; IFSR,
@@ -6614,7 +6559,6 @@ entry_id,name,entry_type,programs,countries
 29667,"LUCES OSORIO, Guillermo Antonio",Individual,VENEZUELA,Venezuela
 29668,"BUCARAN PARAGUAN, Chaim Jose",Individual,VENEZUELA,Venezuela
 29669,"BENAVIDES RONDON, Williams Jose",Individual,VENEZUELA,Venezuela
-29670,"OQUIST KELLEY, Paul Herbert",Individual,NICARAGUA,Nicaragua
 29671,"NAZARANKA, Yuriy Henadzievich",Individual,BELARUS,Belarus
 29672,"GUIDO DE ROMERO, Ana Julia",Individual,NICARAGUA,Nicaragua
 29673,"ATABEKAU, Khazalbek Bakhtsibekavich",Individual,BELARUS,Belarus
@@ -14620,7 +14564,6 @@ entry_id,name,entry_type,programs,countries
 50096,TRANSMARINE NAVIGATION M SDN. BHD.,Entity,SDGT,Malaysia
 50097,K F D GENERAL TRADING L.L.C,Entity,SDGT,United Arab Emirates
 50100,DP SHIPPING LIMITED,Entity,SDGT,Marshall Islands
-50101,DIVINE POWER,Vessel,SDGT,
 50102,KDS SHIPPING LIMITED,Entity,SDGT,Marshall Islands
 50103,LPG OM,Vessel,SDGT,
 50107,TINOS I,Vessel,IRAN-EO13902,
@@ -16748,7 +16691,6 @@ entry_id,name,entry_type,programs,countries
 53886,GLOBAL EMERALD,Vessel,IRAN-EO13902,
 53887,GLOBAL PEAK,Vessel,IRAN-EO13902,
 53888,GLOBAL RANI,Vessel,IRAN-EO13902,
-53889,GLOBAL STAR,Vessel,IRAN-EO13902,
 53890,GLOBAL ACE,Vessel,IRAN-EO13902,
 53891,GLOBAL EVEREST,Vessel,IRAN-EO13902,
 53892,GLOBAL ANGEL,Vessel,IRAN-EO13902,
@@ -17213,7 +17155,6 @@ entry_id,name,entry_type,programs,countries
 54796,ZALE,Vessel,IRAN-EO13902,
 54797,TEODOR SHIPPING L.L.C,Entity,IRAN-EO13902,United Arab Emirates
 54798,NEO SHIPPING INC.,Entity,IRAN-EO13902,Marshall Islands
-54799,URANUS,Vessel,IRAN-EO13902,
 54800,"JO, Kyong Hun",Individual,NPWMD,"Korea, North"
 54801,TAGOR,Vessel,IRAN-EO13902,
 54802,"PATEL, Pankaj Nagjibhai",Individual,IRAN-EO13902,United Arab Emirates; India
@@ -17987,7 +17928,6 @@ entry_id,name,entry_type,programs,countries
 56546,CONCORD SHIPPING INC.,Entity,IRAN-EO13902,Marshall Islands
 56547,GOLDEN EAGLE,Vessel,IRAN-EO13902,
 56548,KURDOS SHIPPING INC.,Entity,IRAN-EO13902,Panama
-56549,KURDOS,Vessel,IRAN-EO13902,
 56550,KASSIA,Vessel,IRAN-EO13902,
 56551,MAJESTY,Vessel,IRAN-EO13902,
 56552,KURDOS II,Vessel,IRAN-EO13902,
@@ -18044,7 +17984,6 @@ entry_id,name,entry_type,programs,countries
 56640,SEAMULL,Vessel,IRAN-EO13902,
 56641,SEA ROCK,Vessel,IRAN-EO13902,
 56643,FLORA DOLCE,Vessel,IRAN-EO13902,
-56644,DIANA,Vessel,IRAN-EO13902,
 56645,J M A,Vessel,IRAN-EO13902,
 56646,S M A,Vessel,IRAN-EO13902,
 56647,"FLORES DE MALPICA, Eloisa",Individual,VENEZUELA-EO13850,Venezuela
@@ -18172,7 +18111,6 @@ entry_id,name,entry_type,programs,countries
 56836,LONGEVITY SHIPPING LIMITED,Entity,IRAN-EO13902,Marshall Islands
 56837,SEA BIRD,Vessel,IRAN-EO13902,
 56838,AVON,Vessel,IRAN-EO13902,
-56839,AL DIAB II,Vessel,IRAN-EO13902,
 56840,ODYSSEY MARINE INC.,Entity,IRAN-EO13902,Marshall Islands
 56850,PAROS MARITIME S.A.,Entity,IRAN-EO13902,Panama
 56851,WANSA GAS SHIPPING CO.,Entity,IRAN-EO13902,Marshall Islands; United Arab Emirates
@@ -18282,7 +18220,6 @@ entry_id,name,entry_type,programs,countries
 57013,GOLDWAVE MARITIME SERVICES INC,Entity,IRAN-EO13902,Marshall Islands
 57014,OCEAN KOI,Vessel,IRAN-EO13902,
 57015,NORTH STAR,Vessel,IRAN-EO13902,
-57016,FELICITA,Vessel,IRAN-EO13902,
 57017,"MOHAMED, Gedo Hamdan Ahmed",Individual,SUDAN-EO14098,Sudan
 57020,"MOHAMED, Tijani Ibrahim Moussa",Individual,SUDAN-EO14098,Sudan
 57021,"ADAM, Elfateh Abdullah Idris",Individual,SUDAN-EO14098,Sudan
