@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19567 | 2026-12-08 | 2026-12-08 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-08 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-08 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-08 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19600 | 2026-12-09 | 2026-12-09 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-09 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-09 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-09 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,21 +26,21 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
-| 2026-12-08 | US | Removed | CANO ALZATE, Yolanda Sofia | Individual | SDNT |
-| 2026-12-08 | US | Removed | KUJUNDZIC, Predrag | Individual | BALKANS |
-| 2026-12-08 | US | Removed | DIAS DE MENDONCA, Leonardo | Individual | SDNTK |
-| 2026-12-08 | US | Removed | ZARIC, Simo | Individual | BALKANS |
-| 2026-12-08 | US | Removed | PAVKOVIC, Nebojsa | Individual | BALKANS |
-| 2026-12-08 | US | Removed | NALETILIC, Mladen | Individual | BALKANS |
-| 2026-12-08 | US | Removed | MORINA, Xhavit | Individual | BALKANS |
-| 2026-12-08 | US | Removed | HADZIHASANOVIC, Enver | Individual | BALKANS |
-| 2026-12-08 | US | Removed | BRDJANIN, Radoslav | Individual | BALKANS |
-| 2026-12-08 | US | Removed | TODOBOLSAS Y COLSOBRES | Entity | SDNT |
-| 2026-12-08 | US | Removed | UNIDAS S.A. | Entity | SDNT |
-| 2026-12-08 | US | Removed | OCCIDENTAL DE PAPELES LTDA. | Entity | SDNT |
-| 2026-12-08 | US | Removed | MIRA E.U. | Entity | SDNT |
-| 2026-12-08 | US | Removed | DRAGADOS Y MUELLES GAVIOTA LTDA. | Entity | SDNT |
-| 2026-12-08 | US | Removed | CRIADERO LA LUISA E.U. | Entity | SDNT |
+| 2026-12-09 | US | Removed | DISTRIBUIDORA Y COMERCIALIZADORA ATAF | Entity | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-09 | US | Removed | 3NOD DIGITAL HONG KONG LIMITED | Entity | RUSSIA-EO14024 |
+| 2026-12-09 | US | Added | LAKAN PRISON | Entity | CAATSA - IRAN |
+| 2026-12-09 | US | Added | BUREVESTMARIN LLC | Entity | SDGT |
+| 2026-12-09 | US | Added | SYNC SOLUTION, SRL | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | AMSTRAD MARITIME CO., LIMITED | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | VICTORIA SHIPPING VENTURES LLC FZ | Entity | SDGT |
+| 2026-12-09 | US | Added | NAEMA TRADING LP | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | SELMA SHIPPING LP | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | PROGRESSIVE TANKERS LP | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | PORTO SHIPPING LP | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | AVERIN, Kirill Vladimirovich | Individual | SDGT |
+| 2026-12-09 | US | Added | OLIMA SHIP SERVICES LP | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | EVERLOADING LP | Entity | IRAN-EO13902 |
+| 2026-12-09 | US | Added | DOMINION SHIP SERVICES LP | Entity | IRAN-EO13902 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)

@@ -6,15 +6,15 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Country | US | UK | AU | UN |
 |---|---|---|---|---|
-| Russia | 5218 | 1334 | 1082 | 12 |
-| Iran | 1721 | 253 | 159 | 32 |
-| China | 1199 | 119 | 2 | 7 |
-| Mexico | 1218 | 0 | 0 | 0 |
-| UAE | 786 | 206 | 0 | 3 |
+| Russia | 5220 | 1334 | 1082 | 12 |
+| Iran | 1722 | 253 | 159 | 32 |
+| China | 1200 | 119 | 2 | 7 |
+| Mexico | 1217 | 0 | 0 | 0 |
+| UAE | 791 | 206 | 0 | 3 |
 | Ukraine | 241 | 260 | 117 | 0 |
 | Syria | 300 | 99 | 107 | 8 |
 | North Korea | 233 | 119 | 0 | 141 |
-| Turkey | 390 | 25 | 2 | 1 |
+| Turkey | 391 | 25 | 2 | 1 |
 | Afghanistan | 80 | 57 | 138 | 140 |
 | Lebanon | 366 | 16 | 6 | 1 |
 | Iraq | 173 | 35 | 82 | 87 |
@@ -22,7 +22,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Venezuela | 254 | 32 | 0 | 0 |
 | Myanmar | 189 | 67 | 21 | 0 |
 | Colombia | 259 | 1 | 3 | 3 |
-| United Kingdom | 186 | 47 | 10 | 12 |
+| United Kingdom | 195 | 47 | 10 | 12 |
 | Pakistan | 171 | 41 | 15 | 23 |
 | Cambodia | 183 | 16 | 0 | 0 |
 | India | 175 | 12 | 1 | 1 |
@@ -31,13 +31,13 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Program / regime | Listings |
 |---|---|
-| RUSSIA-EO14024 | 6346 |
-| SDGT | 3371 |
-| IFSR | 1622 |
+| RUSSIA-EO14024 | 6345 |
+| SDGT | 3380 |
+| IFSR | 1623 |
 | SDNTK | 1347 |
 | NPWMD | 1204 |
-| IRAN-EO13902 | 1125 |
-| ILLICIT-DRUGS-EO14059 | 808 |
+| IRAN-EO13902 | 1149 |
+| ILLICIT-DRUGS-EO14059 | 807 |
 | GLOMAG | 739 |
 | IRAN | 678 |
 | UKRAINE-EO13662 | 536 |
