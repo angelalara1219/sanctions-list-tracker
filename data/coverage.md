@@ -9,7 +9,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Russia | 5220 | 1334 | 1082 | 12 |
 | Iran | 1722 | 253 | 159 | 32 |
 | China | 1200 | 119 | 2 | 7 |
-| Mexico | 1217 | 0 | 0 | 0 |
+| Mexico | 1250 | 0 | 0 | 0 |
 | UAE | 791 | 206 | 0 | 3 |
 | Ukraine | 241 | 260 | 117 | 0 |
 | Syria | 300 | 99 | 107 | 8 |
@@ -32,12 +32,12 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Program / regime | Listings |
 |---|---|
 | RUSSIA-EO14024 | 6345 |
-| SDGT | 3380 |
+| SDGT | 3414 |
 | IFSR | 1623 |
 | SDNTK | 1347 |
 | NPWMD | 1204 |
 | IRAN-EO13902 | 1149 |
-| ILLICIT-DRUGS-EO14059 | 807 |
+| ILLICIT-DRUGS-EO14059 | 840 |
 | GLOMAG | 739 |
 | IRAN | 678 |
 | UKRAINE-EO13662 | 536 |

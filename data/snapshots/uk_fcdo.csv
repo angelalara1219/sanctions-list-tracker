@@ -1,5 +1,5 @@
 entry_id,name,entry_type,programs,countries
-AFG0001,HAJI KHAIRULLAH HAJI SATTAR MONEY EXCHANGE,Entity,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,Afghanistan; United Arab Emirates; Iran
+AFG0001,HAJI KHAIRULLAH HAJI SATTAR MONEY EXCHANGE,Entity,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,Iran; Afghanistan; United Arab Emirates
 AFG0002,ROSHAN MONEY EXCHANGE,Entity,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,Pakistan; Afghanistan
 AFG0003,HAQQANI NETWORK (HQN),Entity,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,
 AFG0004,RAHAT LTD.,Entity,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,Pakistan; Afghanistan; Iran
@@ -140,7 +140,7 @@ AFG0138,Rahmatullah SHAH NAWAZ,Individual,The Afghanistan (Sanctions) (EU Exit) 
 AFG0139,ABDUL BASIR NOORZAI,Individual,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,Pakistan
 AFG0140,TOREK AGHA,Individual,The Afghanistan (Sanctions) (EU Exit) Regulations 2020,Pakistan
 AQD0001,ABD AL-RAHMAN BIN UMAYR AL-NU'AYMI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Qatar
-AQD0002,ABDALLAH AZZAM BRIGADES (AAB),Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Lebanon; Syria
+AQD0002,ABDALLAH AZZAM BRIGADES (AAB),Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; Lebanon
 AQD0003,ABU SAYYAF GROUP,Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Philippines
 AQD0004,AFGHAN SUPPORT COMMITTEE (ASC),Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Afghanistan
 AQD0005,AL FURQAN,Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Bosnia and Herzegovina
@@ -217,7 +217,7 @@ AQD0080,THE ARMY OF EMIGRANTS AND SUPPORTERS,Entity,Isil (Da'esh) and Al-Qaeda (
 AQD0081,THE ORGANIZATION OF AL-QAIDA IN THE ISLAMIC MAGHREB,Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Algeria; Mali; Mauritania; Morocco; Niger; Tunisia
 AQD0082,TUNISIAN COMBATANT GROUP,Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Tunisia
 AQD0083,UMMAH TAMEER E-NAU (UTN),Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Afghanistan
-AQD0084,WAFA HUMANITARIAN ORGANIZATION,Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,United Arab Emirates; Afghanistan; Kuwait
+AQD0084,WAFA HUMANITARIAN ORGANIZATION,Entity,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,United Arab Emirates; Kuwait; Afghanistan
 AQD0085,ABD AL-RAHMAN KHALAF UBAYD JUDAY' AL-'ANIZI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria
 AQD0086,'ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0089,ABD AL-BASET AZZOUZ,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Libya
@@ -249,7 +249,7 @@ AQD0116,ABU RUSDAN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctio
 AQD0117,ABU UBAYDAH YUSUF AL-ANABI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Algeria
 AQD0118,Abubakar MOHAMMED SHEKAU,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Nigeria
 AQD0119,ADEL BEN AL-AZHAR BEN YOUSSEF HAMDI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Tunisia
-AQD0120,ADEM YILMAZ,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Germany; Turkey
+AQD0120,ADEM YILMAZ,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Turkey; Germany
 AQD0121,ADNAN ABOU WALID AL-SAHRAOUI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Mali
 AQD0122,AGUS DWIKARNA,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Indonesia
 AQD0123,AHMED ABDULLAH SALEH AL-KHAZMARI AL-ZAHRANI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria
@@ -260,7 +260,7 @@ AQD0127,AKHMED RAJAPOVICH CHATAEV,Individual,Isil (Da'esh) and Al-Qaeda (United 
 AQD0128,AKRAM TURKI HISHAN AL-MAZIDIH,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Iraq; Syria
 AQD0129,AL-AZHAR BEN KHALIFA BEN AHMED ROUINE,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Tunisia
 AQD0130,ALEXANDA AMON KOTEY,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,United States
-AQD0131,ALI BEN TAHER BEN FALEH OUNI HARZI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Iraq; Tunisia; Syria
+AQD0131,ALI BEN TAHER BEN FALEH OUNI HARZI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Iraq; Syria; Tunisia
 AQD0132,ALI MUSA AL-SHAWAKH,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria
 AQD0133,ALI SAYYID MUHAMED MUSTAFA BAKRI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0135,ALY SOLIMAN MASSOUD ABDUL SAYED,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Libya
@@ -318,13 +318,13 @@ AQD0194,HASSAN DAHIR AWEYS,Individual,Isil (Da'esh) and Al-Qaeda (United Nations
 AQD0195,HILARION DEL ROSARIO SANTOS,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Philippines
 AQD0196,HUSAYN JUAYTHINI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Occupied Palestinian Territories
 AQD0197,IBRAHIM ALI ABU BAKR TANTOUSH,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
-AQD0198,Ibrahim Awwad Ibrahim ALI AL-BADRI AL-SAMARRAI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; Iraq
+AQD0198,Ibrahim Awwad Ibrahim ALI AL-BADRI AL-SAMARRAI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Iraq; Syria
 AQD0199,IBRAHIM HASSAN TALI AL-ASIRI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Yemen
 AQD0200,IBRAHIM 'ISA HAJJI MUHAMMAD AL-BAKR,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Qatar
 AQD0202,IBRAHIM SULEIMAN HAMAD AL-HABLAIN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0204,IMED BEN MEKKI ZARKAOUI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,France
 AQD0205,ISAM ALI MOHAMED ALOUCHE,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
-AQD0206,ISLAM SEIT-UMAROVICH ATABIEV,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; Iraq; Russia
+AQD0206,ISLAM SEIT-UMAROVICH ATABIEV,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Iraq; Syria; Russia
 AQD0207,ISNILON TOTONI HAPILON,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Philippines
 AQD0208,Iyad AG GHALI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Mali
 AQD0210,Jaber Abdallah Jaber AHMAD AL-JALAHMAH,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Kuwait
@@ -375,16 +375,16 @@ AQD0264,MUHANNAD AL-NAJDI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations 
 AQD0265,Mushin Fadhil Ayed ASHOUR AL-FADHLI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Kuwait
 AQD0266,Murad Iraklievich Margoshvili,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0268,MUTHANNA HARITH SALMAN AL-DARI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Egypt; Jordan; Iraq
-AQD0269,MYRNA AJIJUL MABANZA,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Philippines; Saudi Arabia
+AQD0269,MYRNA AJIJUL MABANZA,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Saudi Arabia; Philippines
 AQD0270,NAJMUDDIN FARAJ AHMAD,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Norway
 AQD0271,Nashwan Abd Al-Razzaq ABD AL-BAQI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
-AQD0272,NASSER AHMED MUTHANA,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; United Kingdom
+AQD0272,NASSER AHMED MUTHANA,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,United Kingdom; Syria
 AQD0276,NESSIM BEN ROMDHANE SAHRAOUI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Tunisia
 AQD0277,NOUREDDINE BEN ALI BEN BELKASSEM AL-DRISSI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Italy
 AQD0278,NURJAMAN ISAMUDDIN RIDUAN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0279,NUSRET IMAMOVIC,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria
 AQD0280,OMAN ROCHMAN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Indonesia
-AQD0281,OMAR ALI HUSSAIN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; United Kingdom
+AQD0281,OMAR ALI HUSSAIN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,United Kingdom; Syria
 AQD0282,OMAR MAHMOUD UTHMAN,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Jordan
 AQD0283,OTHMAN AHMED OTHMAN AL-GHAMDI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Yemen
 AQD0284,OUMAR DIABY,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria
@@ -417,7 +417,7 @@ AQD0311,SAMI BEN KHAMIS BEN SALEH ELSSEID,Individual,Isil (Da'esh) and Al-Qaeda 
 AQD0312,MOHAMMED SALAHALDIN ABD EL HALIM ZIDANE,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0313,Seifallah Ben Omar Ben Mohamed BEN HASSINE,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Libya; Tunisia
 AQD0315,SHAMIL MAGOMEDOVICH ISMAILOV,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; Iraq
-AQD0316,SHANE DOMINIC CRAWFORD,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; Turkey; Trinidad and Tobago
+AQD0316,SHANE DOMINIC CRAWFORD,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Syria; Trinidad and Tobago; Turkey
 AQD0317,Sofiane BEN GOUMO,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,Libya
 AQD0318,Sulaiman Jassem Sulaiman ALI ABO GHAITH,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
 AQD0319,TARAD MOHAMMAD ALNORI ALFARES ALJARBA,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,
@@ -644,16 +644,16 @@ BIH0002,Milorad Dodik,Individual,The Bosnia and Herzegovina (Sanctions) (EU Exit
 BIH0004,Mania d.o.o.,Entity,The Bosnia and Herzegovina (Sanctions) (EU Exit) Regulations 2020,Bosnia and Herzegovina
 CAF0002,LORD'S RESISTANCE ARMY,Entity,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic; Congo (Democratic Republic)
 CAF0003,FRANCOIS YANGOUVONDA BOZIZE,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
-CAF0004,NOURREDINE ADAM,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Sudan; Central African Republic
+CAF0004,NOURREDINE ADAM,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic; Sudan
 CAF0005,Alfred YEKATOM,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic; Netherlands
 CAF0006,HABIB SOUSSOU,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
-CAF0007,OUMAR YOUNOUS ABDOULAY,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Sudan; Central African Republic
+CAF0007,OUMAR YOUNOUS ABDOULAY,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic; Sudan
 CAF0008,HAROUN GAYE,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
 CAF0009,EUGENE BARRET NGAIKOSSET,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
 CAF0010,JOSEPH KONY,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Congo (Democratic Republic); Central African Republic
 CAF0011,ALI KONY,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,
 CAF0012,SALIM KONY,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
-CAF0013,ABDOULAYE HISSENE,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Chad; Central African Republic
+CAF0013,ABDOULAYE HISSENE,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic; Chad
 CAF0014,MARTIN KOUMTAMADJ,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Chad
 CAF0015,Bi Sidi Souleman,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
 CAF0016,Ali Darassa,Individual,The Central African Republic (Sanctions) (EU Exit) Regulations 2020,Central African Republic
@@ -2221,7 +2221,7 @@ IRQ0137,ADIB SHABAN AL-ANI,Individual,The Iraq (Sanctions) (EU Exit) Regulations
 IRQ0140,ROODI SLEWA,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,
 IRQ0141,MUHAMMAD YUNIS AHMAD AHMAD,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Syria; United Arab Emirates; Iraq
 IRQ0142,YASIR SABAWI IBRAHIM HASAN AL-TIKRITI,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Syria; Iraq
-IRQ0143,OMAR SABAWI IBRAHIM HASAN AL-TIKRITI,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Yemen; Syria
+IRQ0143,OMAR SABAWI IBRAHIM HASAN AL-TIKRITI,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Syria; Yemen
 IRQ0144,AYMAN SABAWI IBRAHIM HASAN AL-TIKRITI,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Syria; Iraq
 IRQ0145,IBRAHIM SABAWI IBRAHIM HASAN AL-TIKRITI,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Syria
 IRQ0146,BASHAR SABAWI IBRAHIM HASAN AL-TIKRITI,Individual,The Iraq (Sanctions) (EU Exit) Regulations 2020,Lebanon; Syria
@@ -2323,7 +2323,7 @@ MYA0024,Myanmar Gems Enterprise (MGE),Entity,The Myanmar (Sanctions) Regulations
 MYA0025,Myanmar Timber Enterprise (MTE),Entity,The Myanmar (Sanctions) Regulations 2021,Myanmar
 MYA0026,Myanmar Pearl Enterprise (MPE),Entity,The Myanmar (Sanctions) Regulations 2021,Myanmar
 MYA0027,State Administration Council,Entity,The Myanmar (Sanctions) Regulations 2021,Myanmar
-MYA0028,Tay Za,Individual,The Myanmar (Sanctions) Regulations 2021,Singapore; Myanmar
+MYA0028,Tay Za,Individual,The Myanmar (Sanctions) Regulations 2021,Myanmar; Singapore
 MYA0029,Htoo Group of Companies,Entity,The Myanmar (Sanctions) Regulations 2021,Myanmar
 MYA0030,Myanmar War Veterans Organisation,Entity,The Myanmar (Sanctions) Regulations 2021,Myanmar
 MYA0031,Quarter Master General Office,Entity,The Myanmar (Sanctions) Regulations 2021,Myanmar

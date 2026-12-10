@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19600 | 2026-12-09 | 2026-12-09 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-09 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-09 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-09 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19633 | 2026-12-10 | 2026-12-10 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-10 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-10 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-10 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,21 +26,21 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
-| 2026-12-09 | US | Removed | DISTRIBUIDORA Y COMERCIALIZADORA ATAF | Entity | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-09 | US | Removed | 3NOD DIGITAL HONG KONG LIMITED | Entity | RUSSIA-EO14024 |
-| 2026-12-09 | US | Added | LAKAN PRISON | Entity | CAATSA - IRAN |
-| 2026-12-09 | US | Added | BUREVESTMARIN LLC | Entity | SDGT |
-| 2026-12-09 | US | Added | SYNC SOLUTION, SRL | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | AMSTRAD MARITIME CO., LIMITED | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | VICTORIA SHIPPING VENTURES LLC FZ | Entity | SDGT |
-| 2026-12-09 | US | Added | NAEMA TRADING LP | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | SELMA SHIPPING LP | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | PROGRESSIVE TANKERS LP | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | PORTO SHIPPING LP | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | AVERIN, Kirill Vladimirovich | Individual | SDGT |
-| 2026-12-09 | US | Added | OLIMA SHIP SERVICES LP | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | EVERLOADING LP | Entity | IRAN-EO13902 |
-| 2026-12-09 | US | Added | DOMINION SHIP SERVICES LP | Entity | IRAN-EO13902 |
+| 2026-12-10 | US | Amended | FLORES MENDOZA, Severo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | RIVERA NAVARRO, Nicolas | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | MARMOLEJO CARMONA, Edgar Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | LARIOS GARCIA, Martin | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | ISIORDIA MARQUEZ, Jorge Luis | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | PARRA MARMOLEJO, Salvador Ulises | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | MEZA ESPINOSA, Carlos Vidal | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | DOMINGUEZ AGRAZ, Maclovio | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | GARCIA ROJAS, Conrrado | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | CONEJO CHAVEZ, Virginio | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | MACHAIN CHAVARIN, Hector Ivan | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | MURILLO PINEDA, Ranferi Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | ARELLANO SANCHEZ, Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | MURILLO PINEDA, Jose Ranferi | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
+| 2026-12-10 | US | Added | ROJAS GARCIA, Jose Manuel | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)
