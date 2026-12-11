@@ -1,4 +1,7 @@
 detected_on,source,change,entry_id,name,entry_type,programs,detail
+2026-12-11,us_ofac,Added,59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",Individual,SDGT,
+2026-12-11,us_ofac,Added,59360,"AL-AWLAKI, Sa'ad bin Atef",Individual,SDGT,
+2026-12-11,un_sc,Amended,QDi.339,‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR,Individual,Al-Qaida,name: ‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI -> ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR
 2026-12-10,us_ofac,Amended,35939,"FLORES MENDOZA, Severo",Individual,SDGT; ILLICIT-DRUGS-EO14059,programs: ILLICIT-DRUGS-EO14059 -> SDGT; ILLICIT-DRUGS-EO14059
 2026-12-10,us_ofac,Added,59213,"RIVERA NAVARRO, Nicolas",Individual,SDGT; ILLICIT-DRUGS-EO14059,
 2026-12-10,us_ofac,Added,59212,"MARMOLEJO CARMONA, Edgar Eduardo",Individual,SDGT; ILLICIT-DRUGS-EO14059,

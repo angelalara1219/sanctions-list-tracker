@@ -12,7 +12,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Mexico | 1250 | 0 | 0 | 0 |
 | UAE | 791 | 206 | 0 | 3 |
 | Ukraine | 241 | 260 | 117 | 0 |
-| Syria | 300 | 99 | 107 | 8 |
+| Syria | 300 | 99 | 107 | 10 |
 | North Korea | 233 | 119 | 0 | 141 |
 | Turkey | 391 | 25 | 2 | 1 |
 | Afghanistan | 80 | 57 | 138 | 140 |
@@ -25,14 +25,14 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | United Kingdom | 195 | 47 | 10 | 12 |
 | Pakistan | 171 | 41 | 15 | 23 |
 | Cambodia | 183 | 16 | 0 | 0 |
-| India | 175 | 12 | 1 | 1 |
+| Yemen | 140 | 15 | 16 | 19 |
 
 ## US: largest programs / regimes
 
 | Program / regime | Listings |
 |---|---|
 | RUSSIA-EO14024 | 6345 |
-| SDGT | 3414 |
+| SDGT | 3416 |
 | IFSR | 1623 |
 | SDNTK | 1347 |
 | NPWMD | 1204 |

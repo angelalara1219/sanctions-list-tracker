@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19633 | 2026-12-10 | 2026-12-10 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-10 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-10 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-11-25 | 2026-12-10 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19635 | 2026-12-11 | 2026-12-11 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6475 | 2026-12-02 | 2026-12-11 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-11 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-11 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,6 +26,9 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
+| 2026-12-11 | US | Added | AL-QOSI, Ibrahim Ahmed Mahmoud | Individual | SDGT |
+| 2026-12-11 | US | Added | AL-AWLAKI, Sa'ad bin Atef | Individual | SDGT |
+| 2026-12-11 | UN | Amended | ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR | Individual | Al-Qaida |
 | 2026-12-10 | US | Amended | FLORES MENDOZA, Severo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 | 2026-12-10 | US | Added | RIVERA NAVARRO, Nicolas | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 | 2026-12-10 | US | Added | MARMOLEJO CARMONA, Edgar Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
@@ -38,9 +41,6 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 | 2026-12-10 | US | Added | CONEJO CHAVEZ, Virginio | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 | 2026-12-10 | US | Added | MACHAIN CHAVARIN, Hector Ivan | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 | 2026-12-10 | US | Added | MURILLO PINEDA, Ranferi Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | ARELLANO SANCHEZ, Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | MURILLO PINEDA, Jose Ranferi | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | ROJAS GARCIA, Jose Manuel | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)
