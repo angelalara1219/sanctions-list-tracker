@@ -17,7 +17,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Turkey | 391 | 25 | 2 | 1 |
 | Afghanistan | 80 | 57 | 138 | 140 |
 | Lebanon | 366 | 16 | 6 | 1 |
-| Iraq | 173 | 35 | 82 | 87 |
+| Iraq | 173 | 37 | 82 | 87 |
 | Belarus | 257 | 69 | 11 | 0 |
 | Venezuela | 254 | 32 | 0 | 0 |
 | Myanmar | 189 | 67 | 21 | 0 |
