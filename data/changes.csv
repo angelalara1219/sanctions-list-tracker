@@ -1,4 +1,9 @@
 detected_on,source,change,entry_id,name,entry_type,programs,detail
+2026-12-15,uk_fcdo,Added,SSU0017,Thomas CIRILLO,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,
+2026-12-15,uk_fcdo,Added,SSU0016,Oyet Nathaniel PIERINO,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,
+2026-12-15,uk_fcdo,Added,SSU0015,Paul Nang MAJOK,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,
+2026-12-15,uk_fcdo,Added,SSU0014,Johnson OLONY,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,
+2026-12-15,uk_fcdo,Added,CYB0130,Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS),Entity,The Cyber (Sanctions) (EU Exit) Regulations 2020,
 2026-12-12,uk_fcdo,Amended,AQD0086,'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI,Individual,Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019,name: 'ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI -> 'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI
 2026-12-11,us_ofac,Added,59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",Individual,SDGT,
 2026-12-11,us_ofac,Added,59360,"AL-AWLAKI, Sa'ad bin Atef",Individual,SDGT,

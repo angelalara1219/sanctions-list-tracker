@@ -6,7 +6,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Country | US | UK | AU | UN |
 |---|---|---|---|---|
-| Russia | 5220 | 1334 | 1082 | 12 |
+| Russia | 5220 | 1335 | 1082 | 12 |
 | Iran | 1722 | 253 | 159 | 32 |
 | China | 1200 | 119 | 2 | 7 |
 | Mexico | 1250 | 0 | 0 | 0 |
@@ -55,7 +55,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | The Global Human Rights Sanctions Regulations 2020 | 186 |
 | The Republic of Belarus (Sanctions) (EU Exit) Regulations 2019 | 167 |
 | The Afghanistan (Sanctions) (EU Exit) Regulations 2020 | 140 |
-| The Cyber (Sanctions) (EU Exit) Regulations 2020 | 109 |
+| The Cyber (Sanctions) (EU Exit) Regulations 2020 | 110 |
 
 ## AU: largest programs / regimes
 
