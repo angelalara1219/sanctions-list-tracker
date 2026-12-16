@@ -9,7 +9,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Russia | 5220 | 1335 | 1082 | 12 |
 | Iran | 1722 | 253 | 159 | 32 |
 | China | 1200 | 119 | 2 | 7 |
-| Mexico | 1250 | 0 | 0 | 0 |
+| Mexico | 1249 | 0 | 0 | 0 |
 | UAE | 791 | 206 | 0 | 3 |
 | Ukraine | 241 | 260 | 117 | 0 |
 | Syria | 300 | 99 | 107 | 10 |
@@ -22,7 +22,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Venezuela | 254 | 32 | 0 | 0 |
 | Myanmar | 189 | 67 | 21 | 0 |
 | Colombia | 259 | 1 | 3 | 3 |
-| United Kingdom | 195 | 47 | 10 | 12 |
+| United Kingdom | 195 | 46 | 10 | 12 |
 | Pakistan | 171 | 41 | 15 | 23 |
 | Cambodia | 190 | 16 | 0 | 0 |
 | Yemen | 140 | 15 | 16 | 19 |
@@ -34,10 +34,10 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | RUSSIA-EO14024 | 6345 |
 | SDGT | 3416 |
 | IFSR | 1623 |
-| SDNTK | 1347 |
+| SDNTK | 1299 |
 | NPWMD | 1204 |
 | IRAN-EO13902 | 1149 |
-| ILLICIT-DRUGS-EO14059 | 840 |
+| ILLICIT-DRUGS-EO14059 | 864 |
 | GLOMAG | 739 |
 | IRAN | 678 |
 | UKRAINE-EO13662 | 536 |
@@ -46,7 +46,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Program / regime | Listings |
 |---|---|
-| The Russia (Sanctions) (EU Exit) Regulations 2019 | 3573 |
+| The Russia (Sanctions) (EU Exit) Regulations 2019 | 3572 |
 | The Syria (Sanctions) (EU Exit) Regulations 2019 | 352 |
 | Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019 | 333 |
 | The Iran (Sanctions) (Nuclear) (EU Exit) Regulations 2019 | 303 |
