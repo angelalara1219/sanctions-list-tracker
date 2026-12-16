@@ -1,4 +1,12 @@
 detected_on,source,change,entry_id,name,entry_type,programs,detail
+2026-12-16,us_ofac,Added,59396,LAOS MOBILE COMMUNICATIONS SOLE CO LTD,Entity,CYBER4,
+2026-12-16,us_ofac,Added,59363,"DARA SECURITY SERVICE CO., LTD.",Entity,CYBER4,
+2026-12-16,us_ofac,Added,59362,"ZD SECURITY CO., LTD.",Entity,CYBER4,
+2026-12-16,us_ofac,Added,59336,"BEST CAMBODIA SECURITY SERVICE CO., LTD.",Entity,CYBER4,
+2026-12-16,us_ofac,Added,59331,"SECURITY RESPONSE CAMBODIA CO., LTD.",Entity,CYBER4,
+2026-12-16,us_ofac,Added,59327,"KIMLEAP, Phat",Individual,CYBER4,
+2026-12-16,us_ofac,Added,59323,"SOPHAT, Ban",Individual,CYBER4,
+2026-12-16,us_ofac,Added,59321,"LEAP SOMNANG SECURITY CO., LTD.",Entity,CYBER4,
 2026-12-15,uk_fcdo,Added,SSU0017,Thomas CIRILLO,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,
 2026-12-15,uk_fcdo,Added,SSU0016,Oyet Nathaniel PIERINO,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,
 2026-12-15,uk_fcdo,Added,SSU0015,Paul Nang MAJOK,Individual,The South Sudan (Sanctions) (EU Exit) Regulations 2019,

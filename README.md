@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19635 | 2026-12-11 | 2026-12-15 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6480 | 2026-12-15 | 2026-12-15 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-15 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-15 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19643 | 2026-12-16 | 2026-12-16 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6480 | 2026-12-15 | 2026-12-16 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-16 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-16 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,6 +26,14 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
+| 2026-12-16 | US | Added | LAOS MOBILE COMMUNICATIONS SOLE CO LTD | Entity | CYBER4 |
+| 2026-12-16 | US | Added | DARA SECURITY SERVICE CO., LTD. | Entity | CYBER4 |
+| 2026-12-16 | US | Added | ZD SECURITY CO., LTD. | Entity | CYBER4 |
+| 2026-12-16 | US | Added | BEST CAMBODIA SECURITY SERVICE CO., LTD. | Entity | CYBER4 |
+| 2026-12-16 | US | Added | SECURITY RESPONSE CAMBODIA CO., LTD. | Entity | CYBER4 |
+| 2026-12-16 | US | Added | KIMLEAP, Phat | Individual | CYBER4 |
+| 2026-12-16 | US | Added | SOPHAT, Ban | Individual | CYBER4 |
+| 2026-12-16 | US | Added | LEAP SOMNANG SECURITY CO., LTD. | Entity | CYBER4 |
 | 2026-12-15 | UK | Added | Thomas CIRILLO | Individual | The South Sudan (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-15 | UK | Added | Oyet Nathaniel PIERINO | Individual | The South Sudan (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-15 | UK | Added | Paul Nang MAJOK | Individual | The South Sudan (Sanctions) (EU Exit) Regulations 2019 |
@@ -33,14 +41,6 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 | 2026-12-15 | UK | Added | Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS) | Entity | The Cyber (Sanctions) (EU Exit) Regulations 2020 |
 | 2026-12-12 | UK | Amended | 'ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR AL-QADULI | Individual | Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-11 | US | Added | AL-QOSI, Ibrahim Ahmed Mahmoud | Individual | SDGT |
-| 2026-12-11 | US | Added | AL-AWLAKI, Sa'ad bin Atef | Individual | SDGT |
-| 2026-12-11 | UN | Amended | ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR | Individual | Al-Qaida |
-| 2026-12-10 | US | Amended | FLORES MENDOZA, Severo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | RIVERA NAVARRO, Nicolas | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | MARMOLEJO CARMONA, Edgar Eduardo | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | LARIOS GARCIA, Martin | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | ISIORDIA MARQUEZ, Jorge Luis | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
-| 2026-12-10 | US | Added | PARRA MARMOLEJO, Salvador Ulises | Individual | SDGT; ILLICIT-DRUGS-EO14059 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)

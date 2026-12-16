@@ -19605,15 +19605,20 @@ entry_id,name,entry_type,programs,countries
 59316,SALUTE LEGEND,Vessel,IRAN-EO13902,
 59317,ALLIED CHARTERING S.A.,Entity,SDGT; IFSR,Greece; Marshall Islands
 59318,"KUZNETSOV, Oleksii",Individual,IRAN-EO13902,United Kingdom
+59321,"LEAP SOMNANG SECURITY CO., LTD.",Entity,CYBER4,Cambodia
 59322,"ROMANOVSCAIA, Ludmila",Individual,IRAN-EO13902,Moldova
+59323,"SOPHAT, Ban",Individual,CYBER4,Cambodia
 59325,MRK SHIPMANAGEMENT SRL,Entity,IRAN-EO13902,Moldova
 59326,"BARANSKYI, Viktor",Individual,IRAN-EO13902,Russia; United Arab Emirates
+59327,"KIMLEAP, Phat",Individual,CYBER4,Cambodia
 59328,EQUUS MARE SHIPPING AND TRADING CO. PTE. LTD.,Entity,IRAN-EO13902,Singapore
 59329,"STERGIOPOULOS, Alexandros",Individual,SDGT,Greece
 59330,ZOLOS SHIPPING SRL,Entity,IRAN-EO13902,Moldova
+59331,"SECURITY RESPONSE CAMBODIA CO., LTD.",Entity,CYBER4,Cambodia
 59332,"SAMSON, Alina",Individual,IRAN-EO13902,Moldova
 59334,OCEAN WIND SHIPPING LTD,Entity,IRAN-EO13902,Marshall Islands
 59335,"FLOURIS, Ioannis",Individual,SDGT,Greece
+59336,"BEST CAMBODIA SECURITY SERVICE CO., LTD.",Entity,CYBER4,Cambodia
 59338,"HAMED, Karim Mohamed Osman",Individual,SDGT,Greece
 59339,"CHRISTOFORIDI, Labrini",Individual,SDGT,Greece
 59340,ARADAS ENERGY FZCO,Entity,SDGT,United Arab Emirates
@@ -19634,3 +19639,6 @@ entry_id,name,entry_type,programs,countries
 59359,LAKAN PRISON,Entity,CAATSA - IRAN,Iran
 59360,"AL-AWLAKI, Sa'ad bin Atef",Individual,SDGT,Yemen
 59361,"AL-QOSI, Ibrahim Ahmed Mahmoud",Individual,SDGT,Yemen
+59362,"ZD SECURITY CO., LTD.",Entity,CYBER4,Cambodia
+59363,"DARA SECURITY SERVICE CO., LTD.",Entity,CYBER4,Cambodia
+59396,LAOS MOBILE COMMUNICATIONS SOLE CO LTD,Entity,CYBER4,Laos

@@ -24,7 +24,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Colombia | 259 | 1 | 3 | 3 |
 | United Kingdom | 195 | 47 | 10 | 12 |
 | Pakistan | 171 | 41 | 15 | 23 |
-| Cambodia | 183 | 16 | 0 | 0 |
+| Cambodia | 190 | 16 | 0 | 0 |
 | Yemen | 140 | 15 | 16 | 19 |
 
 ## US: largest programs / regimes
