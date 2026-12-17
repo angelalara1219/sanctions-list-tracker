@@ -1,4 +1,6 @@
 detected_on,source,change,entry_id,name,entry_type,programs,detail
+2026-12-17,uk_fcdo,Removed,RUS3121,MANDALA,Ship,The Russia (Sanctions) (EU Exit) Regulations 2019,
+2026-12-17,uk_fcdo,Added,RUS3829,IMO 9299135,Ship,The Russia (Sanctions) (EU Exit) Regulations 2019,
 2026-12-16,us_ofac,Removed,40205,"KIM, Myong Chol",Individual,DPRK3,
 2026-12-16,us_ofac,Removed,19308,"WESTLINE ENTERPRISES, INC.",Entity,SDNTK,
 2026-12-16,us_ofac,Removed,19202,"DESARROLLO URBANISTICO DEL ATLANTICO, S.A.",Entity,SDNTK,

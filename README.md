@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19618 | 2026-12-16 | 2026-12-16 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6479 | 2026-12-16 | 2026-12-16 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-16 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-16 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19618 | 2026-12-16 | 2026-12-17 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6479 | 2026-12-17 | 2026-12-17 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-17 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-17 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,6 +26,8 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
+| 2026-12-17 | UK | Removed | MANDALA | Ship | The Russia (Sanctions) (EU Exit) Regulations 2019 |
+| 2026-12-17 | UK | Added | IMO 9299135 | Ship | The Russia (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-16 | US | Removed | KIM, Myong Chol | Individual | DPRK3 |
 | 2026-12-16 | US | Removed | WESTLINE ENTERPRISES, INC. | Entity | SDNTK |
 | 2026-12-16 | US | Removed | DESARROLLO URBANISTICO DEL ATLANTICO, S.A. | Entity | SDNTK |
@@ -39,8 +41,6 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 | 2026-12-16 | US | Removed | TROLL PROPERTIES, INC. | Entity | SDNTK |
 | 2026-12-16 | US | Removed | WAREHOUSE OUTLETS, S.A. | Entity | SDNTK |
 | 2026-12-16 | US | Removed | LA RIVIERA, PANAMA, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | GLENDOR FINANCE S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | WAYSIDE CORPORATION | Entity | SDNTK |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)
