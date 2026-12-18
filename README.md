@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19618 | 2026-12-16 | 2026-12-17 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6479 | 2026-12-17 | 2026-12-17 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-17 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-17 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19635 | 2026-12-18 | 2026-12-18 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6479 | 2026-12-17 | 2026-12-18 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-18 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-18 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,21 +26,21 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
-| 2026-12-17 | UK | Removed | MANDALA | Ship | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-17 | UK | Added | IMO 9299135 | Ship | The Russia (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-16 | US | Removed | KIM, Myong Chol | Individual | DPRK3 |
-| 2026-12-16 | US | Removed | WESTLINE ENTERPRISES, INC. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | DESARROLLO URBANISTICO DEL ATLANTICO, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | MEDAL INVERSIONES, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | ADJUSTMENT BUSINESS CORP. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | GRUPO CEDRO PANAMA S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | VISION 20-20, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | LAGUNA MAR INTERNACIONAL, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | DISTRIBUIDORA MARBELLA, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | INMOBILIARIA MULTI-TIENDAS, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | TROLL PROPERTIES, INC. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | WAREHOUSE OUTLETS, S.A. | Entity | SDNTK |
-| 2026-12-16 | US | Removed | LA RIVIERA, PANAMA, S.A. | Entity | SDNTK |
+| 2026-12-18 | US | Removed | PAOLA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | BELLAGIO | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | ALEXANDRA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | ROBERTA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | PANAREA MARINE S.A. | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | BIANCA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | KEELY SHIPTRADE LIMITED | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | DELFINA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | TOPSAIL SHIPHOLDING INC. | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | CAMILLA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | ODIAR MANAGEMENT S.A. | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | LILIANA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | TRYFO NAVIGATION INC. | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | ADENA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | BABYLON NAVIGATION DMCC | Entity | IRAN-EO13902 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)

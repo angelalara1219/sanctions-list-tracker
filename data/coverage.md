@@ -6,37 +6,37 @@ Generated from the latest snapshots. A listing is counted under every country ti
 
 | Country | US | UK | AU | UN |
 |---|---|---|---|---|
-| Russia | 5220 | 1335 | 1082 | 12 |
-| Iran | 1722 | 253 | 159 | 32 |
-| China | 1200 | 119 | 2 | 7 |
+| Russia | 5221 | 1335 | 1082 | 12 |
+| Iran | 1724 | 253 | 159 | 32 |
+| China | 1201 | 119 | 2 | 7 |
 | Mexico | 1249 | 0 | 0 | 0 |
 | UAE | 791 | 206 | 0 | 3 |
-| Ukraine | 241 | 260 | 117 | 0 |
+| Ukraine | 242 | 260 | 117 | 0 |
 | Syria | 300 | 99 | 107 | 10 |
 | North Korea | 233 | 119 | 0 | 141 |
-| Turkey | 391 | 25 | 2 | 1 |
+| Turkey | 396 | 25 | 2 | 1 |
 | Afghanistan | 80 | 57 | 138 | 140 |
 | Lebanon | 366 | 16 | 6 | 1 |
 | Iraq | 173 | 37 | 82 | 87 |
 | Belarus | 257 | 69 | 11 | 0 |
-| Venezuela | 254 | 32 | 0 | 0 |
+| Venezuela | 253 | 32 | 0 | 0 |
 | Myanmar | 189 | 67 | 21 | 0 |
+| United Kingdom | 199 | 46 | 10 | 12 |
 | Colombia | 259 | 1 | 3 | 3 |
-| United Kingdom | 195 | 46 | 10 | 12 |
-| Pakistan | 171 | 41 | 15 | 23 |
+| Pakistan | 172 | 41 | 15 | 23 |
 | Cambodia | 190 | 16 | 0 | 0 |
-| Yemen | 140 | 15 | 16 | 19 |
+| India | 180 | 12 | 1 | 1 |
 
 ## US: largest programs / regimes
 
 | Program / regime | Listings |
 |---|---|
 | RUSSIA-EO14024 | 6345 |
-| SDGT | 3416 |
+| SDGT | 3417 |
 | IFSR | 1623 |
 | SDNTK | 1299 |
 | NPWMD | 1204 |
-| IRAN-EO13902 | 1149 |
+| IRAN-EO13902 | 1134 |
 | ILLICIT-DRUGS-EO14059 | 864 |
 | GLOMAG | 739 |
 | IRAN | 678 |
