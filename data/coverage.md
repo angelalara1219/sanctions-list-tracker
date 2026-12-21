@@ -12,7 +12,7 @@ Generated from the latest snapshots. A listing is counted under every country ti
 | Mexico | 1249 | 0 | 0 | 0 |
 | UAE | 791 | 206 | 0 | 3 |
 | Ukraine | 242 | 260 | 117 | 0 |
-| Syria | 300 | 99 | 107 | 10 |
+| Syria | 300 | 99 | 108 | 10 |
 | North Korea | 233 | 119 | 0 | 141 |
 | Turkey | 396 | 25 | 2 | 1 |
 | Afghanistan | 80 | 57 | 138 | 140 |
