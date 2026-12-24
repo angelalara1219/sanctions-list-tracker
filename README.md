@@ -15,10 +15,10 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- STATUS:START -->
 | List | Regulator | Entries | Last change | Last checked | Status |
 |---|---|---|---|---|---|
-| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19635 | 2026-12-18 | 2026-12-23 | OK |
-| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6478 | 2026-12-23 | 2026-12-23 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-12-23 | 2026-12-23 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
-| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-23 | OK |
+| US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19635 | 2026-12-18 | 2026-12-24 | OK |
+| UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6478 | 2026-12-23 | 2026-12-24 | OK |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-12-24 | 2026-12-24 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-24 | OK |
 <!-- STATUS:END -->
 
 ## Latest changes
@@ -26,6 +26,7 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
+| 2026-12-24 | AU | Amended | ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR | Individual | 1267 (ISIL (Da'esh) and Al-Qaida) |
 | 2026-12-23 | UK | Removed | Syriatel | Entity | The Syria (Sanctions) (EU Exit) Regulations 2019 |
 | 2026-12-23 | AU | Amended | ‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI | Individual | 1267 (ISIL (Da'esh) and Al-Qaida) |
 | 2026-12-21 | AU | Amended | ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR | Individual | 1267 (ISIL (Da'esh) and Al-Qaida) |
@@ -40,7 +41,6 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 | 2026-12-18 | US | Removed | TOPSAIL SHIPHOLDING INC. | Entity | IRAN-EO13902 |
 | 2026-12-18 | US | Removed | CAMILLA | Vessel | IRAN-EO13902 |
 | 2026-12-18 | US | Removed | ODIAR MANAGEMENT S.A. | Entity | IRAN-EO13902 |
-| 2026-12-18 | US | Removed | LILIANA | Vessel | IRAN-EO13902 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)
