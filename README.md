@@ -17,7 +17,7 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 |---|---|---|---|---|---|
 | US | [OFAC (Treasury) - SDN List](https://sanctionslist.ofac.treas.gov/Home/SdnList) | 19635 | 2026-12-18 | 2026-12-25 | OK |
 | UK | [FCDO - UK Sanctions List](https://www.gov.uk/government/publications/the-uk-sanctions-list) | 6478 | 2026-12-23 | 2026-12-25 | OK |
-| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-12-24 | 2026-12-25 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
+| AU | [DFAT - Australian Sanctions Consolidated List](https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list) | 4024 | 2026-11-27 | 2026-12-25 | OK (via [OpenSanctions mirror](https://www.opensanctions.org/datasets/au_dfat_sanctions/) of DFAT's file) |
 | UN | [UN Security Council - Consolidated List](https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list) | 1008 | 2026-12-11 | 2026-12-25 | OK |
 <!-- STATUS:END -->
 
@@ -26,10 +26,7 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 <!-- LATEST:START -->
 | Detected | List | Change | Name | Type | Program |
 |---|---|---|---|---|---|
-| 2026-12-24 | AU | Amended | ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR | Individual | 1267 (ISIL (Da'esh) and Al-Qaida) |
 | 2026-12-23 | UK | Removed | Syriatel | Entity | The Syria (Sanctions) (EU Exit) Regulations 2019 |
-| 2026-12-23 | AU | Amended | ‘ABD AL-RAHMAN MUHAMMAD MUSTAFA AL-QADULI | Individual | 1267 (ISIL (Da'esh) and Al-Qaida) |
-| 2026-12-21 | AU | Amended | ‘ABD AL-RAHMAN MOHAMMAD MUSTAFA ABD AL-QADER QADDU AL SHAYKHLAR | Individual | 1267 (ISIL (Da'esh) and Al-Qaida) |
 | 2026-12-18 | US | Removed | PAOLA | Vessel | IRAN-EO13902 |
 | 2026-12-18 | US | Removed | BELLAGIO | Vessel | IRAN-EO13902 |
 | 2026-12-18 | US | Removed | ALEXANDRA | Vessel | IRAN-EO13902 |
@@ -41,6 +38,9 @@ So I automated it. Every weekday, a GitHub Action downloads each list, compares 
 | 2026-12-18 | US | Removed | TOPSAIL SHIPHOLDING INC. | Entity | IRAN-EO13902 |
 | 2026-12-18 | US | Removed | CAMILLA | Vessel | IRAN-EO13902 |
 | 2026-12-18 | US | Removed | ODIAR MANAGEMENT S.A. | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | LILIANA | Vessel | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | TRYFO NAVIGATION INC. | Entity | IRAN-EO13902 |
+| 2026-12-18 | US | Removed | ADENA | Vessel | IRAN-EO13902 |
 <!-- LATEST:END -->
 
 Full log: [`data/changes.csv`](data/changes.csv) · Where listings are concentrated, by country and program: [`data/coverage.md`](data/coverage.md)
@@ -104,6 +104,7 @@ You can also kick off a run from the **Actions** tab with **Run workflow**.
 - Public government data only. Nothing here comes from any employer or non-public source.
 - The Australian fallback file comes from [OpenSanctions](https://www.opensanctions.org/), used under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for this non-commercial project. Any business use of OpenSanctions data needs their commercial license.
 - Name changes that are only capitalization or spacing (for example "Zhi Chen" to "Zhi CHEN") are not logged as amendments.
+- Some Australian listings carry several names, and the file doesn't always put them in the same order. If the name on record is still on the listing, that isn't logged as an amendment either.
 - This is a monitoring convenience, not a screening tool and not legal advice. Screening decisions should always be made against the official list and with the full identifying details.
 - The country view in `coverage.md` shows where listings are concentrated (by nationality, citizenship or address). It is not a list of embargoed countries.
 - Possible next additions: the EU Financial Sanctions File and OFAC's non-SDN Consolidated List.

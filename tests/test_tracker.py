@@ -94,6 +94,23 @@ class TrackerTests(unittest.TestCase):
         new = [src.Entry("GHR0179", "Zhi  CHEN", "Individual", "Global Human Rights")]
         self.assertEqual(t.diff("uk_fcdo", old, new, "2026-11-14"), [])
 
+    def test_au_swapped_names_are_not_an_amendment(self):
+        rows = au_rows()
+        second = list(rows[2])
+        second[2] = "Ivan Ivanovich PETROV"
+        first_order = src.parse_au_rows(rows[:3] + [second] + rows[3:])
+        swapped = src.parse_au_rows(rows[:2] + [second] + rows[2:])
+        self.assertNotEqual(first_order[0].name, swapped[0].name)
+        t.keep_known_names(first_order, swapped, src.LISTED_NAMES["au_dfat"])
+        self.assertEqual(t.diff("au_dfat", first_order, swapped, "2026-12-28"), [])
+
+        # A name that's really gone still gets logged.
+        rows[2][2] = "Pyotr SIDOROV"
+        renamed = src.parse_au_rows(rows)
+        t.keep_known_names(first_order, renamed, src.LISTED_NAMES["au_dfat"])
+        changes = t.diff("au_dfat", first_order, renamed, "2026-12-28")
+        self.assertEqual([c.change for c in changes], ["Amended"])
+
     def test_au_falls_back_to_mirror_when_dfat_blocks(self):
         wb = Workbook()
         for row in au_rows():

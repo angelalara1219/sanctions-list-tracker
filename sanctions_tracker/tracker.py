@@ -23,7 +23,7 @@ from dataclasses import asdict, dataclass, fields
 from datetime import date
 from pathlib import Path
 
-from .sources import ROUTES, SOURCES, Entry, Source
+from .sources import LISTED_NAMES, ROUTES, SOURCES, Entry, Source
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -118,6 +118,17 @@ def diff(source: str, old: list[Entry], new: list[Entry], today: str) -> list[Ch
 
 def same(a: str, b: str) -> bool:
     return " ".join(a.split()).casefold() == " ".join(b.split()).casefold()
+
+
+def keep_known_names(old: list[Entry], new: list[Entry], listed: dict[str, set[str]]) -> None:
+    """If a listing still carries the name we had for it, keep using that name.
+    Otherwise a file that swaps the order of someone's names from day to day
+    would log a new "amendment" each time."""
+    before = {e.entry_id: e.name for e in old}
+    for e in new:
+        name = before.get(e.entry_id)
+        if name and any(same(name, n) for n in listed.get(e.entry_id, ())):
+            e.name = name
 
 
 def check_shrink(old: list[Entry], new: list[Entry]) -> None:
@@ -245,6 +256,7 @@ def run_source(src: Source, today: str, prev: Status | None) -> tuple[Status, li
     old = read_csv(snapshot_path(src.key), Entry)
     new = src.fetch_and_parse()
     check_shrink(old, new)
+    keep_known_names(old, new, LISTED_NAMES.get(src.key, {}))
     changes = diff(src.key, old, new, today) if old else []
     write_csv(snapshot_path(src.key),
               sorted(new, key=lambda e: (e.entry_id.zfill(12), e.entry_id)), Entry)

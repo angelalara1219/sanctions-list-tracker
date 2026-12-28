@@ -43,6 +43,11 @@ AU_MIRROR_XLSX = "https://data.opensanctions.org/datasets/latest/au_dfat_sanctio
 # Which route each source used on this run, for the status table.
 ROUTES: dict[str, str] = {}
 
+# Every name DFAT shows for a listing, by reference number. The tracker uses
+# this to tell a real name change from the file listing the same names in a
+# different order.
+LISTED_NAMES: dict[str, dict[str, set[str]]] = {}
+
 
 @dataclass
 class Entry:
@@ -265,7 +270,10 @@ def parse_au_rows(rows: list[list]) -> list[Entry]:
         base = m.group(1)
         is_primary = ref == base and (c_name_type is None or "primary" in get(c_name_type).lower()
                                       or not get(c_name_type))
-        g = grouped.setdefault(base, {"name": "", "type": "", "regimes": [], "countries": []})
+        g = grouped.setdefault(base, {"name": "", "type": "", "regimes": [], "countries": [],
+                                      "names": set()})
+        if get(c_name):
+            g["names"].add(get(c_name))
         if get(c_name) and (is_primary or not g["name"]):
             g["name"] = get(c_name)
         g["type"] = g["type"] or get(c_type)
@@ -277,6 +285,7 @@ def parse_au_rows(rows: list[list]) -> list[Entry]:
                for ref, g in grouped.items()]
     if not entries:
         raise ParseError("no AU rows found")
+    LISTED_NAMES["au_dfat"] = {ref: g["names"] for ref, g in grouped.items()}
     return entries
 
 
